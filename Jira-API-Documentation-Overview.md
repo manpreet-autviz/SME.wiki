@@ -1,914 +1,1160 @@
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;text-align:center;'><strong><span style="font-size:19px;">Atlassian Jira REST API Overview</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;text-align:center;'><strong><span style="font-size:19px;">&nbsp;</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:16px;">1. All Issues</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Endpoint</span></strong><span style="font-size:13px;">: `GET /rest/api/2/search`</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Description</span></strong><span style="font-size:13px;">: This API to retrieve a list of issues that match specific JQL queries. For example, you can search for all open issues assigned to a particular user, all issues with a specific label, or issues created within a specific date range</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Documentation</span></strong><span style="font-size:13px;">: [All Issue API Documentation] <span style="color:#0563C1;text-decoration:underline;"><a href="(https%3A/docs.atlassian.com/software/jira/docs/api/REST/9.7.2/%23api/2/issue-editIssue)">(https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/search-search)</a></span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><strong><span style="font-size:13px;color:black;">Swagger URL</span></strong></span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:black;">:</span></span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;">&nbsp; (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/filterJiraTicket)<br>&nbsp;</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">Request</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">QUERY PARAMETERS</span></strong></p>
-<table style="border-collapse:collapse;border:none;">
-    <tbody>
-        <tr>
-            <td style="width: 155.8pt;border: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Parameter</span></strong></p>
-            </td>
-            <td style="width: 155.85pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Type</span></strong></p>
-            </td>
-            <td style="width: 155.85pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Description</span></strong></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">&nbsp;</span></strong></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">jql&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">string&nbsp; &nbsp; &nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="font-size:13px;">a JQL query string<br>&nbsp;<br> <span style="background:yellow;">i.e:</span></span><span style="background:yellow;">&nbsp;</span><span style="font-size:13px;background:yellow;">project in (&quot;FCO&quot;, &quot;HPBS&quot;) and issuetype = Epic and&nbsp;</span><span style="font-size:13px;background:yellow;">status</span><span style="font-size:13px;background:yellow;">&nbsp;= &quot;To Do&quot; and assignee = 60dc58fa7fcd820073d94368 &nbsp; &nbsp; ORDER BY priority ASC</span><span style="font-size:13px;">&nbsp; &nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;// &nbsp;60dc58fa7fcd820073d94368 is assignee account Id</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp;</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; startAt</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">int&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">the index of the first issue to return (0-based)</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; maxResults&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">&nbsp;</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp;</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp;</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp;</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; int&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">the maximum number of issues to return (defaults to 50). The maximum allowable value is dictated by the Jira property &apos;jira.search.views.default.max&apos;. If you specify a value that is higher than this number, your search results will be truncated.</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;validateQuery</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Boolean<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Default: true</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">whether to validate the JQL query</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">fields&nbsp; &nbsp; &nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">string&nbsp; &nbsp; &nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">the list of fields to return for each issue. By default, all navigable fields are returned.</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">expand&nbsp;&nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">string&nbsp; &nbsp; &nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">A comma-separated list of the parameters to expand.</span></p>
-            </td>
-        </tr>
-    </tbody>
-</table>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">&nbsp;</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">Responses</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">STATUS 200</span></strong><span style="font-size:13px;">: application/jsonReturns a JSON representation of the search results.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">EXAMPLE<br>&nbsp;</span></strong><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:10px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>expand</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;names,schema&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>startAt</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>0</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>maxResults</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>50</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>total</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>1</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>issues</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>[</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>expand</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10001&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/issue/10001&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>key</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;HSP-1&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; }</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; ]</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:16px;">2. get particular Issue</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Endpoint</span></strong><span style="font-size:13px;">: `GET /rest/api/2/issue/{issueIdOrKey}`</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Description</span></strong><span style="font-size:13px;">: Returns a full representation of the issue for the given issue key.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Documentation</span></strong><span style="font-size:13px;">: [Edit Issue API Documentation]<span style="color:#0563C1;text-decoration:underline;">(</span></span><span style="color:#0563C1;text-decoration:underline;">&nbsp;</span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;"><a href="https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/issue-getIssue">https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/issue-getIssue</a>)</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><strong><span style="font-size:13px;color:black;">Swagger URL</span></strong></span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:black;">:</span></span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;">&nbsp; (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/getJiraTickets)</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">Request</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">QUERY PARAMETERS</span></strong></p>
-<table style="border-collapse:collapse;border:none;">
-    <tbody>
-        <tr>
-            <td style="width: 155.8pt;border: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Parameter</span></strong></p>
-            </td>
-            <td style="width: 155.85pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Type</span></strong></p>
-            </td>
-            <td style="width: 155.85pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Description</span></strong></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">&nbsp;</span></strong></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">fields&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">string&nbsp; &nbsp; &nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">the list of fields to return for the issue. By default, all fields are returned.</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;expand</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">string&nbsp; &nbsp; &nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp;</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; properties</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">&nbsp;</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp;</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp;</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp;</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; string&nbsp; &nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">the list of properties to return for the issue. By default no properties are returned.</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;updateHistory</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Boolean<br>&nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp;</span></p>
-            </td>
-        </tr>
-    </tbody>
-</table>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">&nbsp;</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">Responses</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">STATUS 200</span></strong><span style="font-size:13px;">: application/jsonReturns a full representation of a Jira issue in JSON format.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">EXAMPLE<br>&nbsp;</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>expand</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10002&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/issue/10002&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>key</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;EX-1&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>fields</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>watcher</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/issue/EX-1/watchers&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>isWatching</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>false</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>watchCount</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>1</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>watchers</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: [</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/user?username=fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>displayName</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Fred F. User&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>active</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>false</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;]</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; },</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>attachment</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: [</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2.0/attachments/10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>filename</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;picture.jpg&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>author</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/user?username=fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>key</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;JIRAUSER10100&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>emailAddress</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;fred@example.com&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>avatarUrls</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>48x48</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/useravatar?size=large&amp;ownerId=fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>24x24</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/useravatar?size=small&amp;ownerId=fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>16x16</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/useravatar?size=xsmall&amp;ownerId=fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>32x32</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/useravatar?size=medium&amp;ownerId=fred&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; },</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>displayName</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Fred F. User&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>active</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>true</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>deleted</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>false</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>timeZone</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Australia/Sydney&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>locale</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;en_AU&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;},</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>created</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;2023-08-31T09:59:04.863+0000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>size</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>23123</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>mimeType</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;image/jpeg&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>content</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/attachments/10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>thumbnail</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/thumbnail/10000&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; ],</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>sub-tasks</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: [</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>type</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>inward</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Parent&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>outward</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Sub-task&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;},</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>outwardIssue</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10003&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>key</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;EX-2&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/issue/EX-2&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>fields</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>status</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>iconUrl</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira//images/icons/statuses/open.png&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Open&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; ],</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>description</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;example bug report&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>project</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/project/EX&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>key</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;EX&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Example&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>avatarUrls</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>48x48</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/projectavatar?size=large&amp;pid=10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>24x24</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/projectavatar?size=small&amp;pid=10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>16x16</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/projectavatar?size=xsmall&amp;pid=10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>32x32</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/projectavatar?size=medium&amp;pid=10000&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;},</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>projectCategory</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/projectCategory/10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;FIRST&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>description</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;First Project Category&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; },</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>comment</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: [</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/issue/10010/comment/10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>author</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/user?username=fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>displayName</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Fred F. User&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>active</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>false</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;},</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>body</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque eget venenatis elit. Duis eu justo eget augue iaculis fermentum. Sed semper quam laoreet nisi egestas at posuere augue semper.&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>updateAuthor</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/user?username=fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>displayName</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Fred F. User&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>active</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>false</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;},</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>created</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;2023-08-31T09:59:04.835+0000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>updated</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;2023-08-31T09:59:04.835+0000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>visibility</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>type</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;role&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>value</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Administrators&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; ],</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>issuelinks</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: [</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10001&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>type</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Dependent&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>inward</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;depends on&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>outward</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;is depended by&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;},</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>outwardIssue</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10004L&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>key</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;PRJ-2&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/issue/PRJ-2&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>fields</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>status</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>iconUrl</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira//images/icons/statuses/open.png&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Open&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;},</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10002&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>type</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Dependent&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>inward</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;depends on&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>outward</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;is depended by&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;},</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>inwardIssue</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10004&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>key</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;PRJ-3&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/issue/PRJ-3&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>fields</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>status</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>iconUrl</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira//images/icons/statuses/open.png&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Open&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; ],</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>worklog</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: [</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/issue/10010/worklog/10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>author</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/user?username=fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>displayName</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Fred F. User&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>active</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>false</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;},</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>updateAuthor</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/user?username=fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>displayName</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Fred F. User&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>active</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>false</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;},</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>comment</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;I did some work here.&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>updated</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;2023-08-31T09:59:04.869+0000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>visibility</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>type</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;group&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>value</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;jira-developers&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;},</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>started</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;2023-08-31T09:59:04.869+0000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>timeSpent</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;3h 20m&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>timeSpentSeconds</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>12000</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;100028&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>issueId</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10002&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; ],</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>updated</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>1</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>timetracking</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>originalEstimate</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10m&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>remainingEstimate</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;3m&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>timeSpent</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;6m&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>originalEstimateSeconds</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>600</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>remainingEstimateSeconds</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>200</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>timeSpentSeconds</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>400</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; }</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; }<span style="background:whitesmoke;">,</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>names</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>watcher</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;watcher&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>attachment</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;attachment&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>sub-tasks</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;sub-tasks&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>description</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;description&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>project</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;project&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>comment</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;comment&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>issuelinks</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;issuelinks&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>worklog</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;worklog&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>updated</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;updated&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>timetracking</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;timetracking&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; }<span style="background:whitesmoke;">,</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>schema</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>{}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:16px;">3. Create Issue</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Endpoint</span></strong><span style="font-size:13px;">: `POST /rest/api/2/issue`</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Description</span></strong><span style="font-size:13px;">: Creates an issue or a sub-task from a JSON representation.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Documentation</span></strong><span style="font-size:13px;">: [Edit Issue API Documentation] <span style="color:#0563C1;text-decoration:underline;"><a href="(%20https%3A/docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/issue-createIssue)">(<span style="font-size:15px;">&nbsp;</span>https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/issue-createIssue)</a></span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><strong><span style="font-size:13px;color:black;">Swagger URL</span></strong></span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:black;">:</span></span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;">&nbsp; (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-ticket-controller/saveJiraTicket)</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">Request</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">QUERY PARAMETERS</span></strong></p>
-<table style="border-collapse:collapse;border:none;">
-    <tbody>
-        <tr>
-            <td style="width: 155.8pt;border: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Parameter</span></strong></p>
-            </td>
-            <td style="width: 155.85pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Type</span></strong></p>
-            </td>
-            <td style="width: 155.85pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Description</span></strong></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">&nbsp;</span></strong></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">updateHistory</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Boolean</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Default: true</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">if true then the user&apos;s project history is updated</span></p>
-            </td>
-        </tr>
-    </tbody>
-</table>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">&nbsp;</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">EXAMPLE</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>update</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>worklog</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: [</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>add</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>timeSpent</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;60m&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>started</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;2011-07-05T11:05:00.000+0000&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; ]</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; }<span style="background:whitesmoke;">,</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>fields</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>project</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; },</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>summary</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;something&apos;s wrong&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>issuetype</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; },</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>assignee</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;homer&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; },</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>reporter</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;smithers&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; },</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>priority</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;20000&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; },</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>labels</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: [</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;bugfix&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;blitz_test&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; ],</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>timetracking</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>originalEstimate</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>remainingEstimate</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;5&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; },</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>security</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; },</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>versions</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: [</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; ],</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>environment</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;environment&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>description</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;description&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>duedate</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;2011-03-11&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>fixVersions</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: [</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10001&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; ],</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>components</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: [</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; ],</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>customfield_30000</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: [</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10002&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; ],</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>customfield_80000</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>value</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;red&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; },</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>customfield_20000</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;06/Jul/11 3:25 PM&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>customfield_40000</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;this is a text field&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>customfield_70000</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;: [</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;jira-administrators&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;jira-software-users&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; ],</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>customfield_60000</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;jira-software-users&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>customfield_50000</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;this is a text area. big text.&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>customfield_10000</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;09/Jun/81&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; }</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">Responses</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">STATUS 201</span></strong><span style="font-size:13px;">: Returned if it updated the issue successfully.<br> <strong>EXAMPLE</strong></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>key</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;TST-24&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/issue/10000&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">STATUS 400</span></strong><span style="font-size:13px;">: Returned if the user doesn&apos;t have permissions to disable user&rsquo;s notification.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>errorMessages</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>[]<span style="background:whitesmoke;">,</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>errors</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>priority</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Could not find valid &apos;id&apos; or &apos;name&apos; in priority object.&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; }</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">&nbsp;</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:16px;">4. Edit Issue</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Endpoint</span></strong><span style="font-size:13px;">: `PUT /rest/api/2/issue/{issueIdOrKey}`</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Description</span></strong><span style="font-size:13px;">: This API allows you to edit an existing issue in Jira. You can modify various attributes of the issue, such as its summary, description, status, priority, and more. This endpoint supports updating the issue&apos;s fields.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Documentation</span></strong><span style="font-size:13px;">: [Edit Issue API Documentation] <span style="color:#0563C1;text-decoration:underline;"><a href="(https%3A/docs.atlassian.com/software/jira/docs/api/REST/9.7.2/%23api/2/issue-editIssue)">(https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/issue-editIssue)</a>&nbsp; &nbsp;</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><strong><span style="font-size:13px;color:black;">Swagger URL</span></strong></span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:black;">:</span></span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;">&nbsp; (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/UpdataJiraTicket)<br>&nbsp;&nbsp;</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><strong><span style="font-size:13px;color:windowtext;">Payload</span></strong></span><span style="color:#0563C1;text-decoration:underline;"><strong><span style="font-size:13px;">:&nbsp;</span></strong></span><span style="color:#0563C1;text-decoration:underline;"><strong><span style="font-size:13px;color:windowtext;">For update priority</span></strong></span></p>
-<table style="border-collapse:collapse;border:none;">
-    <tbody>
-        <tr>
-            <td style="width: 467.5pt;border: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;">{</span></span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;">&nbsp; &nbsp; &nbsp;&quot;fields&quot;: {</span></span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp;&quot;priority&quot;: {</span></span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;id&quot;: &quot;2&quot;</span></span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp;}</span></span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;">&nbsp; &nbsp; &nbsp;}</span></span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;">}<br>&nbsp;// id will change according to&nbsp;</span></span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">priority</span></span></p>
-            </td>
-        </tr>
-    </tbody>
-</table>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;"><span style="text-decoration:none;">&nbsp;</span></span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><strong><span style="font-size:16px;color:windowtext;">UpdateSatatus</span></strong></span><span style="color:#0563C1;text-decoration:underline;"><strong><span style="font-size:13px;color:windowtext;">: To update the status of an issue in Jira, you can follow these steps:</span></strong></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><strong><span style="font-size:13px;color:windowtext;">Fetch Available Transitions</span></strong></span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">:</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">Use the GET /rest/api/2/issue/{issueIdOrKey}/transitions API endpoint to fetch the available transitions for the issue. This will give you a list of transition IDs that you can use to update the status.</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;"><span style="text-decoration:none;">&nbsp;</span></span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">GET /rest/api/2/issue/{issueIdOrKey}/transitions</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">This will return a JSON response with information about available transitions and their IDs.</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;"><span style="text-decoration:none;">&nbsp;</span></span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><strong><span style="font-size:13px;color:windowtext;">Choose the Desired Transition:</span></strong></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">From the list of available transitions, identify the one that corresponds to the status transition you want to perform. Note down its id.</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;"><span style="text-decoration:none;">&nbsp;</span></span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><strong><span style="font-size:13px;color:windowtext;">Update Status:</span></strong></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">Use the POST /rest/api/2/issue/{issueIdOrKey}/transitions API endpoint to update the status of the issue. Pass the chosen transition ID in the JSON payload as you mentioned:</span></span></p>
-<table style="border-collapse:collapse;border:none;">
-    <tbody>
-        <tr>
-            <td style="width: 467.5pt;border: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">{</span></span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">&nbsp; &quot;transition&quot;: {</span></span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">&nbsp; &nbsp; &quot;id&quot;: &quot;chosen_transition_id&quot;</span></span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">&nbsp; }</span></span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">}</span></span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">//Replace &quot;chosen_transition_id&quot; with the actual transition ID you want to use.</span></span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">//POST /rest/api/2/issue/{issueIdOrKey}/transitions</span></span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;">//This will perform the transition and update the status of the issue according to the chosen transition.</span></span></p>
-            </td>
-        </tr>
-    </tbody>
-</table>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;"><span style="text-decoration:none;">&nbsp;</span></span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:windowtext;"><br>&nbsp;</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">Request</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">QUERY PARAMETERS</span></strong></p>
-<table style="border-collapse:collapse;border:none;">
-    <tbody>
-        <tr>
-            <td style="width: 155.8pt;border: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Parameter</span></strong></p>
-            </td>
-            <td style="width: 155.85pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Type</span></strong></p>
-            </td>
-            <td style="width: 155.85pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Description</span></strong></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">&nbsp;</span></strong></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">notifyUsers&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Boolean</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Default: true</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">Send the email with notification that the issue was updated to users that watch it. Admin or project admin permissions are required to disable the notification.</span></p>
-            </td>
-        </tr>
-    </tbody>
-</table>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">&nbsp;</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">EXAMPLE</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>update</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>summary</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:[{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>set</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Bug in business logic&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>}],&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>components</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:[{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>set</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>}],&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>timetracking</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:[{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>edit</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>originalEstimate</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;1w 1d&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>remainingEstimate</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;4d&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>}}],&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>labels</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:[{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>add</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;triaged&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>},{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>remove</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;blocker&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>}]}</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>fields</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>summary</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;This is a shorthand for a set operation on the summary field&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>customfield_10010</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#33AA33;'>1</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>customfield_10000</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;This is a shorthand for a set operation on a text custom field&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>}</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>historyMetadata</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>type</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;myplugin:type&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>description</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;text description&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>descriptionKey</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;plugin.changereason.i18.key&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>activityDescription</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;text description&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>activityDescriptionKey</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;plugin.activity.i18.key&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>actor</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;tony&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>displayName</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Tony&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>type</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;mysystem-user&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>avatarUrl</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://mysystem/avatar/tony.jpg&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>url</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://mysystem/users/tony&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>},&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>generator</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;mysystem-1&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>type</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;mysystem-application&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>},&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>cause</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;myevent&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>type</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;mysystem-event&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>},&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>extraData</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>keyvalue</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;extra data&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>goes</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;here&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>}}</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>properties</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>[{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>key</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;key1&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>value</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&apos;properties&apos; : &apos;can be set at issue create or update time&apos;},{&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>key</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;key2&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>value</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&apos;and&apos; : &apos;there can be multiple properties&apos;}]</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>}<br>&nbsp;<br>&nbsp;</span><strong><span style="font-size:19px;">Responses</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">STATUS 400</span></strong><span style="font-size:13px;">: Returned if the requested issue update failed.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">STATUS 204</span></strong><span style="font-size:13px;">: Returned if it updated the issue successfully.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">STATUS 403</span></strong><span style="font-size:13px;">: Returned if the user doesn&apos;t have permissions to disable user&rsquo;s notification.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="font-size:13px;">&nbsp;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:16px;">5. Get all statuses</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Endpoint</span></strong><span style="font-size:13px;">: `GET /rest/api/2/project/{projectIdOrKey}/statuses`</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Description</span></strong><span style="font-size:13px;">: This API retrieves a list of all issue statuses available in Jira. You can use this information to understand the possible statuses an issue can have. Statuses are important for workflow management in Jira.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Documentation</span></strong><span style="font-size:13px;">: [Get Status API Documentation] <span style="color:#0563C1;text-decoration:underline;"><a href="https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/%23api/2/project-getAllStatuses">(https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/project-getAllStatuses)</a><br>&nbsp;<br>&nbsp;</span><span style="color:#0563C1;text-decoration:underline;"><strong><span style="color:black;">Swagger URL</span></strong></span><span style="color:#0563C1;text-decoration:underline;"><span style="color:black;">:</span>&nbsp; (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/getStatuses)</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="font-size:13px;">&nbsp;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">Responses</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">STATUS 200</span></strong><span style="font-size:13px;">&nbsp;- application/jsonReturned if the project exists and the user has permission to view its components. Contains a full representation of issue types with status values which are valid for each issue type.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">EXAMPLE</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>[</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://localhost:8090/jira/rest/api/2.0/issueType/3&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;3&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Task&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>subtask</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#33AA33;'>false</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>statuses</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>[</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://localhost:8090/jira/rest/api/2.0/status/10000&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>description</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;The issue is currently being worked on.&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>iconUrl</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://localhost:8090/jira/images/icons/progress.gif&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;In Progress&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; },</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://localhost:8090/jira/rest/api/2.0/status/5&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>description</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;The issue is closed.&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>iconUrl</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://localhost:8090/jira/images/icons/closed.gif&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Closed&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;5&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; ]</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp;&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>]</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:16px;">&nbsp;6. Get priorities</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Endpoint</span></strong><span style="font-size:13px;">: `GET /rest/api/2/priority`</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Description</span></strong><span style="font-size:13px;">: This API retrieves a list of all issue priorities defined in Jira. Priorities help in classifying the importance or urgency of issues. You can use this endpoint to fetch the available priority levels.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Documentation</span></strong><span style="font-size:13px;">: [Get Priority API Documentation] (<span style="color:#0563C1;text-decoration:underline;"><a href="https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/%23api/2/priority-getPriorities">https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/priority-getPriorities</a></span>)</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;"><br>&nbsp;</span></span><span style="color:#0563C1;text-decoration:underline;"><strong><span style="font-size:13px;color:black;">Swagger URL</span></strong></span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:black;">:</span></span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;">&nbsp; &nbsp;(https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/getAllPriority)</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">Responses</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">STATUS 200</span></strong><span style="font-size:13px;">&nbsp;- application/jsonReturned if the priorities exists and the user has permission to view it. Contains a full representation of the priority in JSON format.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">EXAMPLE</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>[</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/priority/3&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>statusColor</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;#009900&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>description</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Major loss of function.&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>iconUrl</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/images/icons/priorities/major.png&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Major&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; <span style="background:whitesmoke;">},</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/priority/5&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>statusColor</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;#cfcfcf&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>description</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Very little impact.&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>iconUrl</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/images/icons/priorities/trivial.png&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Trivial&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; <span style="background:whitesmoke;">}</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>]</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="font-size:13px;">&nbsp;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:16px;">7. Find bulk assignable users</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Endpoint</span></strong><span style="font-size:13px;">: `GET /rest/api/2/user/assignable/multiProjectSearch`</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Description</span></strong><span style="font-size:13px;">: This API allows you to search for users who are assignable to issues in multiple projects. You can specify search criteria to filter users based on various attributes.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Documentation</span></strong><span style="font-size:13px;">: [User Assignable Multi-Project Search API Documentation] (<span style="color:#0563C1;text-decoration:underline;"><a href="https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/%23api/2/user-findBulkAssignableUsers">https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/user-findBulkAssignableUsers</a></span>)</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="color:#0563C1;text-decoration:underline;"><strong><span style="font-size:13px;color:black;">Swagger URL</span></strong></span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;color:black;">:</span></span><span style="color:#0563C1;text-decoration:underline;"><span style="font-size:13px;">&nbsp; (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/getAllUser)</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">Request</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">QUERY PARAMETERS</span></strong></p>
-<table style="border-collapse:collapse;border:none;">
-    <tbody>
-        <tr>
-            <td style="width: 155.8pt;border: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Parameter</span></strong></p>
-            </td>
-            <td style="width: 155.85pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Type</span></strong></p>
-            </td>
-            <td style="width: 155.85pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Description</span></strong></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">&nbsp;</span></strong></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">username</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; string</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">the username</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp;projectKeys</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp;string</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">the keys of the projects we are finding assignable users for, comma-separated</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">maxResults</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">int</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">Default: 50</span></p>
-            </td>
-        </tr>
-    </tbody>
-</table>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">&nbsp;</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">Responses</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="font-size:13px;">STATUS 200 - application/jsonReturns a full representation of a Jira user in JSON format.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">EXAMPLE</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>[</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/user?username=fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>key</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;JIRAUSER10100&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>emailAddress</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;fred@example.com&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>avatarUrls</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>48x48</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/useravatar?size=large&amp;ownerId=fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>24x24</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/useravatar?size=small&amp;ownerId=fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>16x16</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/useravatar?size=xsmall&amp;ownerId=fred&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>32x32</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/useravatar?size=medium&amp;ownerId=fred&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; }<span style="background:whitesmoke;">,</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>displayName</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Fred F. User&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>active</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>true</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>deleted</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>false</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>timeZone</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Australia/Sydney&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>locale</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;en_AU&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; <span style="background:whitesmoke;">},</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/user?username=andrew&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>key</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;JIRAUSER10200&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;andrew&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>emailAddress</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;andrew@example.com&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>avatarUrls</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>48x48</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/useravatar?size=large&amp;ownerId=andrew&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>24x24</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/useravatar?size=small&amp;ownerId=andrew&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>16x16</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/useravatar?size=xsmall&amp;ownerId=andrew&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>32x32</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/useravatar?size=medium&amp;ownerId=andrew&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; }<span style="background:whitesmoke;">,</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>displayName</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Andrew Anderson&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>active</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>false</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>deleted</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>false</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>timeZone</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Europe/Warsaw&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>locale</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;en_UK&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; <span style="background:whitesmoke;">}</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>]</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="font-size:13px;">&nbsp;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:16px;">&nbsp;8. Get All Projects</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Endpoint</span></strong><span style="font-size:13px;">: `</span> <span style="font-size:13px;">GET /rest/api/2/project `</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Description</span></strong><span style="font-size:13px;">: This API retrieves a list of all projects in your Jira instance. Projects are used to organize work and issues. You can obtain project details such as project keys, names, and descriptions.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Documentation</span></strong><span style="font-size:13px;">: [Get All Projects API Documentation] (<span style="color:#0563C1;text-decoration:underline;"><a href="https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/%23api/2/project-getAllProjects">https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/project-getAllProjects</a></span>)<br> <u><span style="color:#0563C1;"><br>&nbsp;</span><span style="color:#0563C1;text-decoration:underline;"><strong><span style="color:black;">Swagger URL</span></strong></span><span style="color:#0563C1;text-decoration:underline;"><span style="color:black;">:</span>&nbsp; (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/getAllProject)</span></u></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">Request</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">QUERY PARAMETERS</span></strong></p>
-<table style="border-collapse:collapse;border:none;">
-    <tbody>
-        <tr>
-            <td style="width: 155.8pt;border: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Parameter</span></strong></p>
-            </td>
-            <td style="width: 155.85pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Type</span></strong></p>
-            </td>
-            <td style="width: 155.85pt;border-top: 1pt solid windowtext;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-image: initial;border-left: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">Description</span></strong></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><strong><span style="font-size:13px;">&nbsp;</span></strong></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">expand</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; string</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">the parameters to expand</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp;</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-indent:  .5in;line-height:normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp;recent</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">&nbsp; &nbsp; &nbsp; &nbsp;int</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">if this parameter is set then only projects recently accessed by the current user (if not logged in then based on HTTP session) will be returned (maximum count limited to the specified number but no more than 20).</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp;</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">includeArchived</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">boolean</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">whether to include archived projects in response, default: false</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp;</span></p>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 155.8pt;border-right: 1pt solid windowtext;border-bottom: 1pt solid windowtext;border-left: 1pt solid windowtext;border-image: initial;border-top: none;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">browseArchive</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;text-align:center;line-height:normal;'><span style="font-size:13px;">boolean</span></p>
-            </td>
-            <td style="width: 155.85pt;border-top: none;border-left: none;border-bottom: 1pt solid windowtext;border-right: 1pt solid windowtext;padding: 0in 5.4pt;vertical-align: top;">
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">whether to include only projects where current user can browse archive</span></p>
-                <p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:  normal;'><span style="font-size:13px;">&nbsp;</span></p>
-            </td>
-        </tr>
-    </tbody>
-</table>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="font-size:13px;">&nbsp;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">Responses</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">STATUS 200</span></strong><span style="font-size:13px;">&nbsp;- application/jsonReturns a list of projects for which the user has the BROWSE, ADMINISTER or PROJECT_ADMIN project permission.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">EXAMPLE</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>[</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/project/EX&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>key</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;EX&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Example&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>avatarUrls</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>48x48</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/projectavatar?size=large&amp;pid=10000&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>24x24</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/projectavatar?size=small&amp;pid=10000&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>16x16</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/projectavatar?size=xsmall&amp;pid=10000&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>32x32</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/projectavatar?size=medium&amp;pid=10000&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; }</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>projectCategory</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/projectCategory/10000&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;FIRST&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>description</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;First Project Category&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; }</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp;&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>},</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/project/ABC&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10001&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>key</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;ABC&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Alphabetical&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>avatarUrls</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>48x48</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/projectavatar?size=large&amp;pid=10001&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>24x24</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/projectavatar?size=small&amp;pid=10001&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>16x16</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/projectavatar?size=xsmall&amp;pid=10001&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>32x32</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/secure/projectavatar?size=medium&amp;pid=10001&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; }</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>projectCategory</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>{</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://www.example.com/jira/rest/api/2/projectCategory/10000&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;10000&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;FIRST&quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>description</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&quot;:&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;First Project Category&quot;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; &nbsp; &nbsp; }</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp;&nbsp;</span><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>}</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;line-height:107%;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>]</span><strong><span style="font-size:16px;">&nbsp;</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:16px;">&nbsp;</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:16px;">9. Get Issue All Types</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Endpoint</span></strong><span style="font-size:13px;">: `</span> <span style="font-size:13px;">GET /rest/api/2/issuetype `</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Description</span></strong><span style="font-size:13px;">: This API retrieves a list of all issue types defined in Jira. Issue types classify the nature of issues (e.g., bug, task, story). You can use this endpoint to get information about available issue types.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">Documentation</span></strong><span style="font-size:13px;">: [Get Issue All Types API Documentation] (<span style="color:#0563C1;text-decoration:underline;"><a href="https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/%23api/2/issuetype-getIssueAllTypes">https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/issuetype-getIssueAllTypes</a></span>)<br> <u><span style="color:#0563C1;"><br>&nbsp;</span><span style="color:#0563C1;text-decoration:underline;"><strong><span style="color:black;">Swagger URL</span></strong></span><span style="color:#0563C1;text-decoration:underline;"><span style="color:black;">:</span>&nbsp; (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/getAllIssueType)</span></u></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:19px;">Responses</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">STATUS 200</span></strong><span style="font-size:13px;">&nbsp;- application/jsonReturned if the issue type exists and is visible by the calling user.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:13px;">EXAMPLE</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>[</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://localhost:8090/jira/rest/api/2.0/issueType/3&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;3&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>description</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;A task that needs to be done.&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>iconUrl</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://localhost:8090/jira/images/icons/issuetypes/task.png&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Task&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>subtask</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>false</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>avatarId</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>1</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; <span style="background:whitesmoke;">},</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; {</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>self</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://localhost:8090/jira/rest/api/2.0/issueType/1&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>id</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;1&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>description</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;A problem with the software.&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>iconUrl</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;http://localhost:8090/jira/images/icons/issuetypes/bug.png&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>name</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>&quot;Bug&quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>subtask</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>false</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>,</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&nbsp; &nbsp; &nbsp; &nbsp; &quot;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#AA2222;'>avatarId</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>&quot;:&nbsp;</span><span style='font-size:10px;font-family:"Arial",sans-serif;color:#33AA33;'>10002</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:.0001pt;font-size:11.0pt;line-height:normal;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;'>&nbsp; &nbsp; <span style="background:whitesmoke;">}</span></span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style='font-size:10px;font-family:"Arial",sans-serif;color:black;background:whitesmoke;'>]</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:16px;">&nbsp;10. Jira API Access Token</span></strong></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:16px;">External Documentation</span></strong><span style="font-size:13px;">: [Jira API Access Token]</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="font-size:13px;">(<span style="color:#0563C1;text-decoration:underline;"><a href="https://github.com/habeko/portal-backend/wiki/Jira-Api-Access-Token">https://github.com/habeko/portal-backend/wiki/Jira-Api-Access-Token</a></span>)</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><strong><span style="font-size:16px;">Description</span></strong><span style="font-size:13px;">: This external documentation provides information on how to obtain an access token for Jira&apos;s REST API. Access tokens are often required for authentication and authorization when making requests to Jira&apos;s API endpoints.</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="font-size:13px;">&nbsp;</span></p>
-<p style='margin-right:0in;margin-left:0in;font-size:16px;font-family:"Calibri",sans-serif;margin-top:0in;margin-bottom:8.0pt;font-size:11.0pt;'><span style="font-size:13px;">&nbsp;</span></p>
+<div><p>Atlassian Jira REST API Overview</p>
+
+<p>1. All Issues</p>
+
+<p>Endpoint: `GET /rest/api/2/search`</p>
+
+<p>Description: This API to retrieve a list of issues that match specific JQL queries. For example, you can search for all open issues assigned to a particular user, all issues with a specific label, or issues created within a specific date range</p>
+
+<p>Documentation: [All Issue API Documentation] <a href="(https:/docs.atlassian.com/software/jira/docs/api/REST/9.7.2/%23api/2/issue-editIssue)">(https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/search-search)</a></p>
+
+<p>Swagger URL:  (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/filterJiraTicket)<br></p>
+
+<p>Request</p>
+
+<p>QUERY PARAMETERS</p>
+
+<table><colgroup><col><col><col></colgroup><tbody><tr><td><p>Parameter</p></td><td><p>Type</p></td><td><p>Description</p></td></tr>
+<tr><td><p>jql  </p></td><td><p>string </p></td><td><p>a JQL query string<br><br>i.e: project in ("FCO", "HPBS") and issuetype = Epic and status = "To Do" and assignee = 60dc58fa7fcd820073d94368  ORDER BY priority ASC   </p>
+
+<p>//  60dc58fa7fcd820073d94368 is assignee account Id</p>
+
+<p><br>key=HPBS-1585<br>Search the task on key Basis</p>
+
+<p>summary%20~%20"summary title"<br>Search the task on summary Title Basis<br><br></p></td></tr>
+<tr><td><p>                startAt</p></td><td><p>int </p></td><td><p>the index of the first issue to return (0-based)</p></td></tr>
+<tr><td><p>                maxResults </p></td><td><p>                int </p></td><td><p>the maximum number of issues to return (defaults to 50). The maximum allowable value is dictated by the Jira property 'jira.search.views.default.max'. If you specify a value that is higher than this number, your search results will be truncated.</p></td></tr>
+<tr><td><p>               validateQuery</p></td><td><p>               Boolean<br>               Default: true</p></td><td><p>whether to validate the JQL query</p></td></tr>
+<tr><td><p>fields </p></td><td><p>string </p></td><td><p>the list of fields to return for each issue. By default, all navigable fields are returned.</p></td></tr>
+<tr><td><p>expand </p></td><td><p>string </p></td><td><p>A comma-separated list of the parameters to expand.</p></td></tr>
+</tbody></table>
+
+<p>Responses</p>
+
+<p>STATUS 200: application/jsonReturns a JSON representation of the search results.</p>
+
+<p>EXAMPLE<br>{</p>
+
+<p>    "expand": "names,schema",</p>
+
+<p>    "startAt": 0,</p>
+
+<p>    "maxResults": 50,</p>
+
+<p>    "total": 1,</p>
+
+<p>    "issues": [</p>
+
+<p>        {</p>
+
+<p>            "expand": "",</p>
+
+<p>            "id": "10001",</p>
+
+<p>            "self": "http://www.example.com/jira/rest/api/2/issue/10001",</p>
+
+<p>            "key": "HSP-1"</p>
+
+<p>        }</p>
+
+<p>    ]</p>
+
+<p>}</p>
+
+<p>2. get particular Issue</p>
+
+<p>Endpoint: `GET /rest/api/2/issue/{issueIdOrKey}`</p>
+
+<p>Description: Returns a full representation of the issue for the given issue key.</p>
+
+<p>Documentation: [Edit Issue API Documentation]( <a href="#api/2/issue-getIssue">https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/issue-getIssue</a>)</p>
+
+<p>Swagger URL:  (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/getJiraTickets)</p>
+
+<p>Request</p>
+
+<p>QUERY PARAMETERS</p>
+
+<table><colgroup><col><col><col></colgroup><tbody><tr><td><p>Parameter</p></td><td><p>Type</p></td><td><p>Description</p></td></tr>
+<tr><td><p>fields  </p></td><td><p>string </p></td><td><p>the list of fields to return for the issue. By default, all fields are returned.</p></td></tr>
+<tr><td><p>                 expand</p></td><td><p>string </p></td><td></td></tr>
+<tr><td><p>                properties</p></td><td><p>                string </p></td><td><p>the list of properties to return for the issue. By default no properties are returned.</p></td></tr>
+<tr><td><p>               updateHistory</p></td><td><p>               Boolean<br></p></td><td></td></tr>
+</tbody></table>
+
+<p>Responses</p>
+
+<p>STATUS 200: application/jsonReturns a full representation of a Jira issue in JSON format.</p>
+
+<p>EXAMPLE<br></p>
+
+<p>{</p>
+
+<p>    "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",</p>
+
+<p>    "id": "10002",</p>
+
+<p>    "self": "http://www.example.com/jira/rest/api/2/issue/10002",</p>
+
+<p>    "key": "EX-1",</p>
+
+<p>    "fields": {</p>
+
+<p>        "watcher": {</p>
+
+<p>            "self": "http://www.example.com/jira/rest/api/2/issue/EX-1/watchers",</p>
+
+<p>            "isWatching": false,</p>
+
+<p>            "watchCount": 1,</p>
+
+<p>            "watchers": [</p>
+
+<p>                {</p>
+
+<p>                    "self": "http://www.example.com/jira/rest/api/2/user?username=fred",</p>
+
+<p>                    "name": "fred",</p>
+
+<p>                    "displayName": "Fred F. User",</p>
+
+<p>                    "active": false</p>
+
+<p>                }</p>
+
+<p>            ]</p>
+
+<p>        },</p>
+
+<p>        "attachment": [</p>
+
+<p>            {</p>
+
+<p>                "self": "http://www.example.com/jira/rest/api/2.0/attachments/10000",</p>
+
+<p>                "filename": "picture.jpg",</p>
+
+<p>                "author": {</p>
+
+<p>                    "self": "http://www.example.com/jira/rest/api/2/user?username=fred",</p>
+
+<p>                    "key": "JIRAUSER10100",</p>
+
+<p>                    "name": "fred",</p>
+
+<p>                    "emailAddress": "fred@example.com",</p>
+
+<p>                    "avatarUrls": {</p>
+
+<p>                        "48x48": "http://www.example.com/jira/secure/useravatar?size=large&amp;ownerId=fred",</p>
+
+<p>                        "24x24": "http://www.example.com/jira/secure/useravatar?size=small&amp;ownerId=fred",</p>
+
+<p>                        "16x16": "http://www.example.com/jira/secure/useravatar?size=xsmall&amp;ownerId=fred",</p>
+
+<p>                        "32x32": "http://www.example.com/jira/secure/useravatar?size=medium&amp;ownerId=fred"</p>
+
+<p>                    },</p>
+
+<p>                    "displayName": "Fred F. User",</p>
+
+<p>                    "active": true,</p>
+
+<p>                    "deleted": false,</p>
+
+<p>                    "timeZone": "Australia/Sydney",</p>
+
+<p>                    "locale": "en_AU"</p>
+
+<p>                },</p>
+
+<p>                "created": "2023-08-31T09:59:04.863+0000",</p>
+
+<p>                "size": 23123,</p>
+
+<p>                "mimeType": "image/jpeg",</p>
+
+<p>                "content": "http://www.example.com/jira/attachments/10000",</p>
+
+<p>                "thumbnail": "http://www.example.com/jira/secure/thumbnail/10000"</p>
+
+<p>            }</p>
+
+<p>        ],</p>
+
+<p>        "sub-tasks": [</p>
+
+<p>            {</p>
+
+<p>                "id": "10000",</p>
+
+<p>                "type": {</p>
+
+<p>                    "id": "10000",</p>
+
+<p>                    "name": "",</p>
+
+<p>                    "inward": "Parent",</p>
+
+<p>                    "outward": "Sub-task"</p>
+
+<p>                },</p>
+
+<p>                "outwardIssue": {</p>
+
+<p>                    "id": "10003",</p>
+
+<p>                    "key": "EX-2",</p>
+
+<p>                    "self": "http://www.example.com/jira/rest/api/2/issue/EX-2",</p>
+
+<p>                    "fields": {</p>
+
+<p>                        "status": {</p>
+
+<p>                            "iconUrl": "http://www.example.com/jira//images/icons/statuses/open.png",</p>
+
+<p>                            "name": "Open"</p>
+
+<p>                        }</p>
+
+<p>                    }</p>
+
+<p>                }</p>
+
+<p>            }</p>
+
+<p>        ],</p>
+
+<p>        "description": "example bug report",</p>
+
+<p>        "project": {</p>
+
+<p>            "self": "http://www.example.com/jira/rest/api/2/project/EX",</p>
+
+<p>            "id": "10000",</p>
+
+<p>            "key": "EX",</p>
+
+<p>            "name": "Example",</p>
+
+<p>            "avatarUrls": {</p>
+
+<p>                "48x48": "http://www.example.com/jira/secure/projectavatar?size=large&amp;pid=10000",</p>
+
+<p>                "24x24": "http://www.example.com/jira/secure/projectavatar?size=small&amp;pid=10000",</p>
+
+<p>                "16x16": "http://www.example.com/jira/secure/projectavatar?size=xsmall&amp;pid=10000",</p>
+
+<p>                "32x32": "http://www.example.com/jira/secure/projectavatar?size=medium&amp;pid=10000"</p>
+
+<p>            },</p>
+
+<p>            "projectCategory": {</p>
+
+<p>                "self": "http://www.example.com/jira/rest/api/2/projectCategory/10000",</p>
+
+<p>                "id": "10000",</p>
+
+<p>                "name": "FIRST",</p>
+
+<p>                "description": "First Project Category"</p>
+
+<p>            }</p>
+
+<p>        },</p>
+
+<p>        "comment": [</p>
+
+<p>            {</p>
+
+<p>                "self": "http://www.example.com/jira/rest/api/2/issue/10010/comment/10000",</p>
+
+<p>                "id": "10000",</p>
+
+<p>                "author": {</p>
+
+<p>                    "self": "http://www.example.com/jira/rest/api/2/user?username=fred",</p>
+
+<p>                    "name": "fred",</p>
+
+<p>                    "displayName": "Fred F. User",</p>
+
+<p>                    "active": false</p>
+
+<p>                },</p>
+
+<p>                "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque eget venenatis elit. Duis eu justo eget augue iaculis fermentum. Sed semper quam laoreet nisi egestas at posuere augue semper.",</p>
+
+<p>                "updateAuthor": {</p>
+
+<p>                    "self": "http://www.example.com/jira/rest/api/2/user?username=fred",</p>
+
+<p>                    "name": "fred",</p>
+
+<p>                    "displayName": "Fred F. User",</p>
+
+<p>                    "active": false</p>
+
+<p>                },</p>
+
+<p>                "created": "2023-08-31T09:59:04.835+0000",</p>
+
+<p>                "updated": "2023-08-31T09:59:04.835+0000",</p>
+
+<p>                "visibility": {</p>
+
+<p>                    "type": "role",</p>
+
+<p>                    "value": "Administrators"</p>
+
+<p>                }</p>
+
+<p>            }</p>
+
+<p>        ],</p>
+
+<p>        "issuelinks": [</p>
+
+<p>            {</p>
+
+<p>                "id": "10001",</p>
+
+<p>                "type": {</p>
+
+<p>                    "id": "10000",</p>
+
+<p>                    "name": "Dependent",</p>
+
+<p>                    "inward": "depends on",</p>
+
+<p>                    "outward": "is depended by"</p>
+
+<p>                },</p>
+
+<p>                "outwardIssue": {</p>
+
+<p>                    "id": "10004L",</p>
+
+<p>                    "key": "PRJ-2",</p>
+
+<p>                    "self": "http://www.example.com/jira/rest/api/2/issue/PRJ-2",</p>
+
+<p>                    "fields": {</p>
+
+<p>                        "status": {</p>
+
+<p>                            "iconUrl": "http://www.example.com/jira//images/icons/statuses/open.png",</p>
+
+<p>                            "name": "Open"</p>
+
+<p>                        }</p>
+
+<p>                    }</p>
+
+<p>                }</p>
+
+<p>            },</p>
+
+<p>            {</p>
+
+<p>                "id": "10002",</p>
+
+<p>                "type": {</p>
+
+<p>                    "id": "10000",</p>
+
+<p>                    "name": "Dependent",</p>
+
+<p>                    "inward": "depends on",</p>
+
+<p>                    "outward": "is depended by"</p>
+
+<p>                },</p>
+
+<p>                "inwardIssue": {</p>
+
+<p>                    "id": "10004",</p>
+
+<p>                    "key": "PRJ-3",</p>
+
+<p>                    "self": "http://www.example.com/jira/rest/api/2/issue/PRJ-3",</p>
+
+<p>                    "fields": {</p>
+
+<p>                        "status": {</p>
+
+<p>                            "iconUrl": "http://www.example.com/jira//images/icons/statuses/open.png",</p>
+
+<p>                            "name": "Open"</p>
+
+<p>                        }</p>
+
+<p>                    }</p>
+
+<p>                }</p>
+
+<p>            }</p>
+
+<p>        ],</p>
+
+<p>        "worklog": [</p>
+
+<p>            {</p>
+
+<p>                "self": "http://www.example.com/jira/rest/api/2/issue/10010/worklog/10000",</p>
+
+<p>                "author": {</p>
+
+<p>                    "self": "http://www.example.com/jira/rest/api/2/user?username=fred",</p>
+
+<p>                    "name": "fred",</p>
+
+<p>                    "displayName": "Fred F. User",</p>
+
+<p>                    "active": false</p>
+
+<p>                },</p>
+
+<p>                "updateAuthor": {</p>
+
+<p>                    "self": "http://www.example.com/jira/rest/api/2/user?username=fred",</p>
+
+<p>                    "name": "fred",</p>
+
+<p>                    "displayName": "Fred F. User",</p>
+
+<p>                    "active": false</p>
+
+<p>                },</p>
+
+<p>                "comment": "I did some work here.",</p>
+
+<p>                "updated": "2023-08-31T09:59:04.869+0000",</p>
+
+<p>                "visibility": {</p>
+
+<p>                    "type": "group",</p>
+
+<p>                    "value": "jira-developers"</p>
+
+<p>                },</p>
+
+<p>                "started": "2023-08-31T09:59:04.869+0000",</p>
+
+<p>                "timeSpent": "3h 20m",</p>
+
+<p>                "timeSpentSeconds": 12000,</p>
+
+<p>                "id": "100028",</p>
+
+<p>                "issueId": "10002"</p>
+
+<p>            }</p>
+
+<p>        ],</p>
+
+<p>        "updated": 1,</p>
+
+<p>        "timetracking": {</p>
+
+<p>            "originalEstimate": "10m",</p>
+
+<p>            "remainingEstimate": "3m",</p>
+
+<p>            "timeSpent": "6m",</p>
+
+<p>            "originalEstimateSeconds": 600,</p>
+
+<p>            "remainingEstimateSeconds": 200,</p>
+
+<p>            "timeSpentSeconds": 400</p>
+
+<p>        }</p>
+
+<p>    },</p>
+
+<p>    "names": {</p>
+
+<p>        "watcher": "watcher",</p>
+
+<p>        "attachment": "attachment",</p>
+
+<p>        "sub-tasks": "sub-tasks",</p>
+
+<p>        "description": "description",</p>
+
+<p>        "project": "project",</p>
+
+<p>        "comment": "comment",</p>
+
+<p>        "issuelinks": "issuelinks",</p>
+
+<p>        "worklog": "worklog",</p>
+
+<p>        "updated": "updated",</p>
+
+<p>        "timetracking": "timetracking"</p>
+
+<p>    },</p>
+
+<p>    "schema": {}</p>
+
+<p>}</p>
+
+<p>3. Create Issue</p>
+
+<p>Endpoint: `POST /rest/api/2/issue`</p>
+
+<p>Description: Creates an issue or a sub-task from a JSON representation.</p>
+
+<p>Documentation: [Edit Issue API Documentation] <a href="#api/2/issue-createIssue)">( https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/issue-createIssue)</a></p>
+
+<p>Swagger URL:  (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-ticket-controller/saveJiraTicket)</p>
+
+<p>Request</p>
+
+<p>QUERY PARAMETERS</p>
+
+<table><colgroup><col><col><col></colgroup><tbody><tr><td><p>Parameter</p></td><td><p>Type</p></td><td><p>Description</p></td></tr>
+<tr><td><p>updateHistory</p></td><td><p>              Boolean</p>
+
+<p>             Default: true</p></td><td><p>if true then the user's project history is updated</p></td></tr>
+</tbody></table>
+
+<p>EXAMPLE</p>
+
+<p>{</p>
+
+<p>    "update": {</p>
+
+<p>        "worklog": [</p>
+
+<p>            {</p>
+
+<p>                "add": {</p>
+
+<p>                    "timeSpent": "60m",</p>
+
+<p>                    "started": "2011-07-05T11:05:00.000+0000"</p>
+
+<p>                }</p>
+
+<p>            }</p>
+
+<p>        ]</p>
+
+<p>    },</p>
+
+<p>    "fields": {</p>
+
+<p>        "project": {</p>
+
+<p>            "id": "10000"</p>
+
+<p>        },</p>
+
+<p>        "summary": "something's wrong",</p>
+
+<p>        "issuetype": {</p>
+
+<p>            "id": "10000"</p>
+
+<p>        },</p>
+
+<p>        "assignee": {</p>
+
+<p>            "name": "homer"</p>
+
+<p>        },</p>
+
+<p>        "reporter": {</p>
+
+<p>            "name": "smithers"</p>
+
+<p>        },</p>
+
+<p>        "priority": {</p>
+
+<p>            "id": "20000"</p>
+
+<p>        },</p>
+
+<p>        "labels": [</p>
+
+<p>            "bugfix",</p>
+
+<p>            "blitz_test"</p>
+
+<p>        ],</p>
+
+<p>        "timetracking": {</p>
+
+<p>            "originalEstimate": "10",</p>
+
+<p>            "remainingEstimate": "5"</p>
+
+<p>        },</p>
+
+<p>        "security": {</p>
+
+<p>            "id": "10000"</p>
+
+<p>        },</p>
+
+<p>        "versions": [</p>
+
+<p>            {</p>
+
+<p>                "id": "10000"</p>
+
+<p>            }</p>
+
+<p>        ],</p>
+
+<p>        "environment": "environment",</p>
+
+<p>        "description": "description",</p>
+
+<p>        "duedate": "2011-03-11",</p>
+
+<p>        "fixVersions": [</p>
+
+<p>            {</p>
+
+<p>                "id": "10001"</p>
+
+<p>            }</p>
+
+<p>        ],</p>
+
+<p>        "components": [</p>
+
+<p>            {</p>
+
+<p>                "id": "10000"</p>
+
+<p>            }</p>
+
+<p>        ],</p>
+
+<p>        "customfield_30000": [</p>
+
+<p>            "10000",</p>
+
+<p>            "10002"</p>
+
+<p>        ],</p>
+
+<p>        "customfield_80000": {</p>
+
+<p>            "value": "red"</p>
+
+<p>        },</p>
+
+<p>        "customfield_20000": "06/Jul/11 3:25 PM",</p>
+
+<p>        "customfield_40000": "this is a text field",</p>
+
+<p>        "customfield_70000": [</p>
+
+<p>            "jira-administrators",</p>
+
+<p>            "jira-software-users"</p>
+
+<p>        ],</p>
+
+<p>        "customfield_60000": "jira-software-users",</p>
+
+<p>        "customfield_50000": "this is a text area. big text.",</p>
+
+<p>        "customfield_10000": "09/Jun/81"</p>
+
+<p>    }</p>
+
+<p>}</p>
+
+<p>Responses</p>
+
+<p>STATUS 201: Returned if it updated the issue successfully.<br>EXAMPLE</p>
+
+<p>{</p>
+
+<p>    "id": "10000",</p>
+
+<p>    "key": "TST-24",</p>
+
+<p>    "self": "http://www.example.com/jira/rest/api/2/issue/10000"</p>
+
+<p>}</p>
+
+<p>STATUS 400: Returned if the user doesn't have permissions to disable user's notification.</p>
+
+<p>{</p>
+
+<p>    "errorMessages": [],</p>
+
+<p>    "errors": {</p>
+
+<p>        "priority": "Could not find valid 'id' or 'name' in priority object."</p>
+
+<p>    }</p>
+
+<p>}</p>
+
+<p>4. Edit Issue</p>
+
+<p>Endpoint: `PUT /rest/api/2/issue/{issueIdOrKey}`</p>
+
+<p>Description: This API allows you to edit an existing issue in Jira. You can modify various attributes of the issue, such as its summary, description, status, priority, and more. This endpoint supports updating the issue's fields.</p>
+
+<p>Documentation: [Edit Issue API Documentation] <a href="(https:/docs.atlassian.com/software/jira/docs/api/REST/9.7.2/%23api/2/issue-editIssue)">(https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/issue-editIssue)</a>   </p>
+
+<p>Swagger URL:  (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/UpdataJiraTicket)<br> </p>
+
+<p>Payload: For update priority</p>
+
+<table><colgroup><col></colgroup><tbody><tr><td><p>{</p>
+
+<p>  "fields": {</p>
+
+<p>    "priority": {</p>
+
+<p>      "id": "2"</p>
+
+<p>    }</p>
+
+<p>  }</p>
+
+<p>}<br>// id will change according to priority</p></td></tr>
+</tbody></table>
+
+<p>UpdateSatatus: To update the status of an issue in Jira, you can follow these steps:</p>
+
+<p>Fetch Available Transitions:</p>
+
+<p>Use the GET /rest/api/2/issue/{issueIdOrKey}/transitions API endpoint to fetch the available transitions for the issue. This will give you a list of transition IDs that you can use to update the status.</p>
+
+<p>GET /rest/api/2/issue/{issueIdOrKey}/transitions</p>
+
+<p>This will return a JSON response with information about available transitions and their IDs.</p>
+
+<p>Choose the Desired Transition:</p>
+
+<p>From the list of available transitions, identify the one that corresponds to the status transition you want to perform. Note down its id.</p>
+
+<p>Update Status:</p>
+
+<p>Use the POST /rest/api/2/issue/{issueIdOrKey}/transitions API endpoint to update the status of the issue. Pass the chosen transition ID in the JSON payload as you mentioned:</p>
+
+<table><colgroup><col></colgroup><tbody><tr><td><p>{</p>
+
+<p>  "transition": {</p>
+
+<p>    "id": "chosen_transition_id"</p>
+
+<p>  }</p>
+
+<p>}</p>
+
+<p>//Replace "chosen_transition_id" with the actual transition ID you want to use.</p>
+
+<p>//POST /rest/api/2/issue/{issueIdOrKey}/transitions</p>
+
+<p>//This will perform the transition and update the status of the issue according to the chosen transition.</p></td></tr>
+</tbody></table>
+
+<p><br></p>
+
+<p>Request</p>
+
+<p>QUERY PARAMETERS</p>
+
+<table><colgroup><col><col><col></colgroup><tbody><tr><td><p>Parameter</p></td><td><p>Type</p></td><td><p>Description</p></td></tr>
+<tr><td><p>notifyUsers </p></td><td><p>              Boolean</p>
+
+<p>             Default: true</p></td><td><p>Send the email with notification that the issue was updated to users that watch it. Admin or project admin permissions are required to disable the notification.</p></td></tr>
+</tbody></table>
+
+<p>EXAMPLE</p>
+
+<p>{"update":{"summary":[{"set":"Bug in business logic"}],"components":[{"set":""}],"timetracking":[{"edit":{"originalEstimate":"1w 1d","remainingEstimate":"4d"}}],"labels":[{"add":"triaged"},{"remove":"blocker"}]},"fields":{"summary":"This is a shorthand for a set operation on the summary field","customfield_10010":1,"customfield_10000":"This is a shorthand for a set operation on a text custom field"},"historyMetadata":{"type":"myplugin:type","description":"text description","descriptionKey":"plugin.changereason.i18.key","activityDescription":"text description","activityDescriptionKey":"plugin.activity.i18.key","actor":{"id":"tony","displayName":"Tony","type":"mysystem-user","avatarUrl":"http://mysystem/avatar/tony.jpg","url":"http://mysystem/users/tony"},"generator":{"id":"mysystem-1","type":"mysystem-application"},"cause":{"id":"myevent","type":"mysystem-event"},"extraData":{"keyvalue":"extra data","goes":"here"}},"properties":[{"key":"key1","value":'properties' : 'can be set at issue create or update time'},{"key":"key2","value":'and' : 'there can be multiple properties'}]}<br><br>Responses</p>
+
+<p>STATUS 400: Returned if the requested issue update failed.</p>
+
+<p>STATUS 204: Returned if it updated the issue successfully.</p>
+
+<p>STATUS 403: Returned if the user doesn't have permissions to disable user's notification.</p>
+
+<p>5. Get all statuses</p>
+
+<p>Endpoint: `GET /rest/api/2/project/{projectIdOrKey}/statuses`</p>
+
+<p>Description: This API retrieves a list of all issue statuses available in Jira. You can use this information to understand the possible statuses an issue can have. Statuses are important for workflow management in Jira.</p>
+
+<p>Documentation: [Get Status API Documentation] <a href="https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/%23api/2/project-getAllStatuses">(https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/project-getAllStatuses)</a><br><br>Swagger URL:  (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/getStatuses)</p>
+
+<p>Responses</p>
+
+<p>STATUS 200 - application/jsonReturned if the project exists and the user has permission to view its components. Contains a full representation of issue types with status values which are valid for each issue type.</p>
+
+<p>EXAMPLE</p>
+
+<p>[</p>
+
+<p>    {</p>
+
+<p>        "self": "http://localhost:8090/jira/rest/api/2.0/issueType/3",</p>
+
+<p>        "id": "3",</p>
+
+<p>        "name": "Task",</p>
+
+<p>        "subtask": false,</p>
+
+<p>        "statuses": [</p>
+
+<p>            {</p>
+
+<p>                "self": "http://localhost:8090/jira/rest/api/2.0/status/10000",</p>
+
+<p>                "description": "The issue is currently being worked on.",</p>
+
+<p>                "iconUrl": "http://localhost:8090/jira/images/icons/progress.gif",</p>
+
+<p>                "name": "In Progress",</p>
+
+<p>                "id": "10000"</p>
+
+<p>            },</p>
+
+<p>            {</p>
+
+<p>                "self": "http://localhost:8090/jira/rest/api/2.0/status/5",</p>
+
+<p>                "description": "The issue is closed.",</p>
+
+<p>                "iconUrl": "http://localhost:8090/jira/images/icons/closed.gif",</p>
+
+<p>                "name": "Closed",</p>
+
+<p>                "id": "5"</p>
+
+<p>            }</p>
+
+<p>        ]</p>
+
+<p>    }</p>
+
+<p>]</p>
+
+<p> 6. Get priorities</p>
+
+<p>Endpoint: `GET /rest/api/2/priority`</p>
+
+<p>Description: This API retrieves a list of all issue priorities defined in Jira. Priorities help in classifying the importance or urgency of issues. You can use this endpoint to fetch the available priority levels.</p>
+
+<p>Documentation: [Get Priority API Documentation] (<a href="https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/%23api/2/priority-getPriorities">https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/priority-getPriorities</a>)</p>
+
+<p><br>Swagger URL:  (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/getAllPriority)</p>
+
+<p>Responses</p>
+
+<p>STATUS 200 - application/jsonReturned if the priorities exists and the user has permission to view it. Contains a full representation of the priority in JSON format.</p>
+
+<p>EXAMPLE</p>
+
+<p>[</p>
+
+<p>    {</p>
+
+<p>        "self": "http://www.example.com/jira/rest/api/2/priority/3",</p>
+
+<p>        "statusColor": "#009900",</p>
+
+<p>        "description": "Major loss of function.",</p>
+
+<p>        "iconUrl": "http://www.example.com/jira/images/icons/priorities/major.png",</p>
+
+<p>        "name": "Major"</p>
+
+<p>    },</p>
+
+<p>    {</p>
+
+<p>        "self": "http://www.example.com/jira/rest/api/2/priority/5",</p>
+
+<p>        "statusColor": "#cfcfcf",</p>
+
+<p>        "description": "Very little impact.",</p>
+
+<p>        "iconUrl": "http://www.example.com/jira/images/icons/priorities/trivial.png",</p>
+
+<p>        "name": "Trivial"</p>
+
+<p>    }</p>
+
+<p>]</p>
+
+<p>7. Find bulk assignable users</p>
+
+<p>Endpoint: `GET /rest/api/2/user/assignable/multiProjectSearch`</p>
+
+<p>Description: This API allows you to search for users who are assignable to issues in multiple projects. You can specify search criteria to filter users based on various attributes.</p>
+
+<p>Documentation: [User Assignable Multi-Project Search API Documentation] (<a href="https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/%23api/2/user-findBulkAssignableUsers">https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/user-findBulkAssignableUsers</a>)</p>
+
+<p>Swagger URL:  (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/getAllUser)</p>
+
+<p>Request</p>
+
+<p>QUERY PARAMETERS</p>
+
+<table><colgroup><col><col><col></colgroup><tbody><tr><td><p>Parameter</p></td><td><p>Type</p></td><td><p>Description</p></td></tr>
+<tr><td><p>username</p></td><td><p>              string</p></td><td><p>the username</p></td></tr>
+<tr><td><p>       projectKeys</p></td><td><p>       string</p></td><td><p>the keys of the projects we are finding assignable users for, comma-separated</p></td></tr>
+<tr><td><p>maxResults</p></td><td><p>int</p></td><td><p>Default: 50</p></td></tr>
+</tbody></table>
+
+<p>Responses</p>
+
+<p>STATUS 200 - application/jsonReturns a full representation of a Jira user in JSON format.</p>
+
+<p>EXAMPLE</p>
+
+<p>[</p>
+
+<p>    {</p>
+
+<p>        "self": "http://www.example.com/jira/rest/api/2/user?username=fred",</p>
+
+<p>        "key": "JIRAUSER10100",</p>
+
+<p>        "name": "fred",</p>
+
+<p>        "emailAddress": "fred@example.com",</p>
+
+<p>        "avatarUrls": {</p>
+
+<p>            "48x48": "http://www.example.com/jira/secure/useravatar?size=large&amp;ownerId=fred",</p>
+
+<p>            "24x24": "http://www.example.com/jira/secure/useravatar?size=small&amp;ownerId=fred",</p>
+
+<p>            "16x16": "http://www.example.com/jira/secure/useravatar?size=xsmall&amp;ownerId=fred",</p>
+
+<p>            "32x32": "http://www.example.com/jira/secure/useravatar?size=medium&amp;ownerId=fred"</p>
+
+<p>        },</p>
+
+<p>        "displayName": "Fred F. User",</p>
+
+<p>        "active": true,</p>
+
+<p>        "deleted": false,</p>
+
+<p>        "timeZone": "Australia/Sydney",</p>
+
+<p>        "locale": "en_AU"</p>
+
+<p>    },</p>
+
+<p>    {</p>
+
+<p>        "self": "http://www.example.com/jira/rest/api/2/user?username=andrew",</p>
+
+<p>        "key": "JIRAUSER10200",</p>
+
+<p>        "name": "andrew",</p>
+
+<p>        "emailAddress": "andrew@example.com",</p>
+
+<p>        "avatarUrls": {</p>
+
+<p>            "48x48": "http://www.example.com/jira/secure/useravatar?size=large&amp;ownerId=andrew",</p>
+
+<p>            "24x24": "http://www.example.com/jira/secure/useravatar?size=small&amp;ownerId=andrew",</p>
+
+<p>            "16x16": "http://www.example.com/jira/secure/useravatar?size=xsmall&amp;ownerId=andrew",</p>
+
+<p>            "32x32": "http://www.example.com/jira/secure/useravatar?size=medium&amp;ownerId=andrew"</p>
+
+<p>        },</p>
+
+<p>        "displayName": "Andrew Anderson",</p>
+
+<p>        "active": false,</p>
+
+<p>        "deleted": false,</p>
+
+<p>        "timeZone": "Europe/Warsaw",</p>
+
+<p>        "locale": "en_UK"</p>
+
+<p>    }</p>
+
+<p>]</p>
+
+<p> 8. Get All Projects</p>
+
+<p>Endpoint: ` GET /rest/api/2/project `</p>
+
+<p>Description: This API retrieves a list of all projects in your Jira instance. Projects are used to organize work and issues. You can obtain project details such as project keys, names, and descriptions.</p>
+
+<p>Documentation: [Get All Projects API Documentation] (<a href="https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/%23api/2/project-getAllProjects">https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/project-getAllProjects</a>)<br><br>Swagger URL:  (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/getAllProject)</p>
+
+<p>Request</p>
+
+<p>QUERY PARAMETERS</p>
+
+<table><colgroup><col><col><col></colgroup><tbody><tr><td><p>Parameter</p></td><td><p>Type</p></td><td><p>Description</p></td></tr>
+<tr><td><p>expand</p></td><td><p>              string</p></td><td><p>the parameters to expand</p></td></tr>
+<tr><td><p>       recent</p></td><td><p>       int</p></td><td><p>if this parameter is set then only projects recently accessed by the current user (if not logged in then based on HTTP session) will be returned (maximum count limited to the specified number but no more than 20).</p></td></tr>
+<tr><td><p>includeArchived</p></td><td><p>boolean</p></td><td><p>whether to include archived projects in response, default: false</p></td></tr>
+<tr><td><p>browseArchive</p></td><td><p>boolean</p></td><td><p>whether to include only projects where current user can browse archive</p></td></tr>
+</tbody></table>
+
+<p>Responses</p>
+
+<p>STATUS 200 - application/jsonReturns a list of projects for which the user has the BROWSE, ADMINISTER or PROJECT_ADMIN project permission.</p>
+
+<p>EXAMPLE</p>
+
+<p>[</p>
+
+<p>    {</p>
+
+<p>        "self": "http://www.example.com/jira/rest/api/2/project/EX",</p>
+
+<p>        "id": "10000",</p>
+
+<p>        "key": "EX",</p>
+
+<p>        "name": "Example",</p>
+
+<p>        "avatarUrls": {</p>
+
+<p>            "48x48": "http://www.example.com/jira/secure/projectavatar?size=large&amp;pid=10000",</p>
+
+<p>            "24x24": "http://www.example.com/jira/secure/projectavatar?size=small&amp;pid=10000",</p>
+
+<p>            "16x16": "http://www.example.com/jira/secure/projectavatar?size=xsmall&amp;pid=10000",</p>
+
+<p>            "32x32": "http://www.example.com/jira/secure/projectavatar?size=medium&amp;pid=10000"</p>
+
+<p>        },</p>
+
+<p>        "projectCategory": {</p>
+
+<p>            "self": "http://www.example.com/jira/rest/api/2/projectCategory/10000",</p>
+
+<p>            "id": "10000",</p>
+
+<p>            "name": "FIRST",</p>
+
+<p>            "description": "First Project Category"</p>
+
+<p>        }</p>
+
+<p>    },</p>
+
+<p>    {</p>
+
+<p>        "self": "http://www.example.com/jira/rest/api/2/project/ABC",</p>
+
+<p>        "id": "10001",</p>
+
+<p>        "key": "ABC",</p>
+
+<p>        "name": "Alphabetical",</p>
+
+<p>        "avatarUrls": {</p>
+
+<p>            "48x48": "http://www.example.com/jira/secure/projectavatar?size=large&amp;pid=10001",</p>
+
+<p>            "24x24": "http://www.example.com/jira/secure/projectavatar?size=small&amp;pid=10001",</p>
+
+<p>            "16x16": "http://www.example.com/jira/secure/projectavatar?size=xsmall&amp;pid=10001",</p>
+
+<p>            "32x32": "http://www.example.com/jira/secure/projectavatar?size=medium&amp;pid=10001"</p>
+
+<p>        },</p>
+
+<p>        "projectCategory": {</p>
+
+<p>            "self": "http://www.example.com/jira/rest/api/2/projectCategory/10000",</p>
+
+<p>            "id": "10000",</p>
+
+<p>            "name": "FIRST",</p>
+
+<p>            "description": "First Project Category"</p>
+
+<p>        }</p>
+
+<p>    }</p>
+
+<p>] </p>
+
+<p>9. Get Issue All Types</p>
+
+<p>Endpoint: ` GET /rest/api/2/issuetype `</p>
+
+<p>Description: This API retrieves a list of all issue types defined in Jira. Issue types classify the nature of issues (e.g., bug, task, story). You can use this endpoint to get information about available issue types.</p>
+
+<p>Documentation: [Get Issue All Types API Documentation] (<a href="https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/%23api/2/issuetype-getIssueAllTypes">https://docs.atlassian.com/software/jira/docs/api/REST/9.7.2/#api/2/issuetype-getIssueAllTypes</a>)<br><br>Swagger URL:  (https://api-dev.firmencockpit.online/swagger-ui/index.html#/jira-controller/getAllIssueType)</p>
+
+<p>Responses</p>
+
+<p>STATUS 200 - application/jsonReturned if the issue type exists and is visible by the calling user.</p>
+
+<p>EXAMPLE</p>
+
+<p>[</p>
+
+<p>    {</p>
+
+<p>        "self": "http://localhost:8090/jira/rest/api/2.0/issueType/3",</p>
+
+<p>        "id": "3",</p>
+
+<p>        "description": "A task that needs to be done.",</p>
+
+<p>        "iconUrl": "http://localhost:8090/jira/images/icons/issuetypes/task.png",</p>
+
+<p>        "name": "Task",</p>
+
+<p>        "subtask": false,</p>
+
+<p>        "avatarId": 1</p>
+
+<p>    },</p>
+
+<p>    {</p>
+
+<p>        "self": "http://localhost:8090/jira/rest/api/2.0/issueType/1",</p>
+
+<p>        "id": "1",</p>
+
+<p>        "description": "A problem with the software.",</p>
+
+<p>        "iconUrl": "http://localhost:8090/jira/images/icons/issuetypes/bug.png",</p>
+
+<p>        "name": "Bug",</p>
+
+<p>        "subtask": false,</p>
+
+<p>        "avatarId": 10002</p>
+
+<p>    }</p>
+
+<p>]</p>
+
+<p> 10. Jira API Access Token</p>
+
+<p>External Documentation: [Jira API Access Token]</p>
+
+<p>(<a href="https://github.com/habeko/portal-backend/wiki/Jira-Api-Access-Token">https://github.com/habeko/portal-backend/wiki/Jira-Api-Access-Token</a>)</p>
+
+<p>Description: This external documentation provides information on how to obtain an access token for Jira's REST API. Access tokens are often required for authentication and authorization when making requests to Jira's API endpoints.</p>
+
+</div>
